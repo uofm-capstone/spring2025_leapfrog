@@ -11,8 +11,8 @@
 * Client Meeting Notes:
 <https://livememphis-my.sharepoint.com/:w:/r/personal/nmosman_memphis_edu/Documents/4-9-2025%20Meeting%20Notes.docx?d=w5a93dc5fa2504613942f078a000cbe7a&csf=1&web=1&e=aUBctN>
 
-* Sprint 3 Demo Day ppt:
- <https://docs.google.com/presentation/d/1WJAErGWY4A57GtHuTaIDCBTBjq8lHj1J-tyWdWbYcH4/edit?usp=sharing>
+* Sprint 1 Demo Day ppt:
+ <https://docs.google.com/presentation/d/1ub_uc_TA9ASsFkTqenqteI9cgiW2PN_l3W7wv6oyXLs/edit?slide=id.g4dfce81f19_0_45#slide=id.g4dfce81f19_0_45>
   
 ## Frog Capture AI Recognizer
 
